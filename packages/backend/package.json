@@ -1,0 +1,36 @@
+{
+  "name": "starknet-devrail402-backend",
+  "version": "1.0.0",
+  "description": "DevRail 402 Backend for Starknet Hackathon",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "nodemon src/index.js",
+    "build": "tsc",
+    "dev:ts": "ts-node src/index.ts"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "crypto": "^1.0.1",
+    "dotenv": "^16.3.1",
+    "express": "^4.18.2",
+    "starknet": "^6.0.0"
+  },
+  "devDependencies": {
+    "@types/cors": "^2.8.13",
+    "@types/express": "^4.17.17",
+    "@types/node": "^20.5.0",
+    "nodemon": "^3.0.1",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.1.6"
+  },
+  "keywords": [
+    "starknet",
+    "devrail",
+    "402",
+    "payment",
+    "api"
+  ],
+  "author": "Starknet DevRail Team",
+  "license": "MIT"
+}

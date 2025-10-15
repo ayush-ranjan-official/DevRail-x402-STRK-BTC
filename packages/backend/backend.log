@@ -1,0 +1,31 @@
+
+> starknet-devrail402-backend@1.0.0 dev:ts
+> ts-node src/index.ts
+
+🚀 DevRail 402 API Server running on port 3006
+🔗 Contract Address: 0x67a6dd6535ab73ea1c7728b0bf272874c284c1f8c53b31881e34528823e4c14
+💰 Token Address: 0x04718f5a0fc34cc1af16a1cdee98ffb20c31f5cd61d6ab07201858f4287c938d
+💎 Service Fee: 1000000000000000000 wei
+🌐 Starknet RPC: http://localhost:5050/rpc
+📋 Health Check: http://localhost:3006/health
+🔐 Protected Endpoint: http://localhost:3006/api/get-data
+🔒 Confidential payment request from ::1
+🔒 Confidential Payment Required for ::1. Nonce: 182a1d6925e1bc2242ba1058e855753e
+🔒 Confidential payment request from ::1
+🔒 Confidential Payment Required for ::1. Nonce: 20555bb33149ce5fe99b08f2cf3d1879
+🔒 Payment Required for ::1. Nonce: 69c62516e1190ba8469e4a31a1ac8871
+🔍 Verifying transaction: 0x623eed39a124295d01d50473ae846e058324544effd005be23e86f1c1c1f519
+🔍 Event from contract: {
+  from_address: '0x67a6dd6535ab73ea1c7728b0bf272874c284c1f8c53b31881e34528823e4c14',
+  keys: [
+    '0x3589561d6274a479b06e3558ad69227d7b171a61c12b6505273ba13806269b4',
+    '0x64b48806902a367c8598f4f95c305e8c1a1acba5f082d294a43793113115691',
+    '0x69c62516e1190ba8469e4a31a1ac8871',
+    '0x0'
+  ],
+  data: [ '0xde0b6b3a7640000', '0x0' ]
+}
+🔍 Nonce verification - Event: 0x69c62516e1190ba8469e4a31a1ac8871 (140597766597245378356435801056633194609), Stored: 0x69c62516e1190ba8469e4a31a1ac8871 (140597766597245378356435801056633194609)
+✅ Payment verified successfully for transaction: 0x623eed39a124295d01d50473ae846e058324544effd005be23e86f1c1c1f519
+💰 Payer: 0x64b48806902a367c8598f4f95c305e8c1a1acba5f082d294a43793113115691, Amount: 1000000000000000000
+📊 Data served to payer: 0x64b48806902a367c8598f4f95c305e8c1a1acba5f082d294a43793113115691
